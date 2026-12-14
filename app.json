@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Faith App",
+    "slug": "faith-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "faithapp",
+    "userInterfaceStyle": "automatic",
+    "platforms": ["ios", "android"],
+    "ios": {
+      "bundleIdentifier": "com.yourcompany.faithapp",
+      "supportsTablet": false,
+      "infoPlist": { "ITSAppUsesNonExemptEncryption": false }
+    },
+    "android": {
+      "package": "com.yourcompany.faithapp",
+      "adaptiveIcon": {
+        "backgroundColor": "#0A4A3F",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-router",
+      ["expo-splash-screen", { "backgroundColor": "#04201B", "image": "./assets/images/splash-icon.png", "imageWidth": 160 }],
+      ["expo-notifications", { "color": "#0E5A4F" }],
+      ["expo-location", { "locationWhenInUsePermission": "Your location is used to calculate accurate prayer times and the qibla direction where you are." }]
+    ]
+  }
+}
